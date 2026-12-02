@@ -28,7 +28,7 @@ char   mem[MEM_SIZE] = {0};
 int main(int argc, char **argv)
 {
 	char	   *f	   = NULL;
-	char	    str[5] = {0};
+	char	    str[6] = {0};
 	struct inst inst   = {0, 0, 0, 0};
 
 	if (argc != 2) {
@@ -43,6 +43,7 @@ int main(int argc, char **argv)
 	f = read_file(argv[1]);
 	for (;;) {
 		memmove(str, (f + cur * INST_SIZE), INST_SIZE);
+		str[5] = '\0';
 		if (strlen(str) == 0) break;
 		if (strlen(str) < 5) {
 			fprintf(stderr,
