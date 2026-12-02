@@ -1,4 +1,4 @@
-*7A00 s
+*4800 set h
 *6501 set e
 *6C02 set l
 *6C03 set l
@@ -8,19 +8,19 @@
 *5707 set w
 *6F08 set o
 *7209 set r
-*6C0A
-*640B
-*210C
+*6C0A set l
+*640B set d
+*210C set !
 *0A0D
-*00F0
-*01F1
-*00F2
-*0EF3
-*00F4
-/F0F2
-<F200
-+F1F0
-|F3F4
-=F0F4
--F1F4
-[F407
+*00F0 set ptr to zero
+*01F1 create incrementer
+*00F2 set scratch to zero
+*0EF3 set length of str
+*00F4 set cmp to zero
+/F0F2 copy the value reference by ptr to scratch label: l_start
+<F200 output scratch
++F1F0 increment ptr
+|F3F4 copy length to cmp
+=F0F4 check ptr and length (in cmp) are equal
+-F1F4 not the comparision
+[F407 jump if they are not equal back, seven instructions, i.e l_start

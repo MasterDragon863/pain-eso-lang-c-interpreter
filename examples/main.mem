@@ -1,6 +1,0 @@
-*410 set x
-<0000 output x
->0001 input into y
-<0101 ouput y
-|0102 copy x to z
-<0200 output z

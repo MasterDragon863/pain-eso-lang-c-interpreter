@@ -11,7 +11,7 @@ Every instruction in this language works like this::
 
 Thus, each instructions is 5 characters long. The src and destination are 2 hex digits.
 The language relies on a 256 byte memory array. You can reference cells each cell in memory like you would an array, with an index, which are values 0 - 255 (in hex, so 00 to FF).
-
+Commments are any characters that are not an instruction or 0 - 9, or A - F (only capitals). I prefer keeping all the comments in lower case to not accidently put a valid value in place.
 
 The operations are shown as below:
 
