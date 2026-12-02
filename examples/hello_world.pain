@@ -1,0 +1,26 @@
+*7A00 s
+*6501 set e
+*6C02 set l
+*6C03 set l
+*6F04 set o
+*2C05 set 
+*2006 set ' '
+*5707 set w
+*6F08 set o
+*7209 set r
+*6C0A
+*640B
+*210C
+*0A0D
+*00F0
+*01F1
+*00F2
+*0EF3
+*00F4
+/F0F2
+<F200
++F1F0
+|F3F4
+=F0F4
+-F1F4
+[F407

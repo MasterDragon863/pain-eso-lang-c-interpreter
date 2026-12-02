@@ -1,0 +1,22 @@
+BasedOnStyle: Google
+
+IndentWidth: 8
+TabWidth: 8
+UseTab: Always
+ColumnLimit: 80
+
+BreakBeforeBraces: Linux
+AlignAfterOpenBracket: Align
+
+AllowShortIfStatementsOnASingleLine: true
+AllowShortLoopsOnASingleLine: false
+AllowShortFunctionsOnASingleLine: None
+
+SpaceBeforeParens: ControlStatements
+SpacesInParentheses: false
+SpacesBeforeTrailingComments: 1
+
+AlignConsecutiveAssignments: true
+AlignConsecutiveDeclarations: true
+PointerAlignment: Right
+IndentCaseLabels: false
